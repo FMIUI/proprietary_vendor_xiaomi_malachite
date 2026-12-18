@@ -697,7 +697,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/malachite/proprietary/vendor/etc/cust_color.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color.xml \
     vendor/xiaomi/malachite/proprietary/vendor/etc/cust_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_pq.xml \
     vendor/xiaomi/malachite/proprietary/vendor/etc/dolby/dax-default-spatializer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default-spatializer.xml \
-    vendor/xiaomi/malachite/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/xiaomi/malachite/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
     vendor/xiaomi/malachite/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
     vendor/xiaomi/malachite/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
@@ -737,6 +736,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/init.cccirpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccirpcd.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/init.vtservice_aidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vtservice_aidl.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/ipsec_mon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipsec_mon.rc \
+    vendor/xiaomi/malachite/proprietary/vendor/etc/init/miface.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miface.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/miteelog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miteelog.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
@@ -844,6 +844,7 @@ PRODUCT_PACKAGES += \
     7816-3-T1 \
     APUWareApusysAidlServer \
     APUWareUtilsAidlServer \
+    android.frameworks.displayservice@1.0 \
     android.hardware.bluetooth.audio-impl-mediatek \
     arm.graphics-V4-ndk \
     arm.mali.platform-V2-ndk \
@@ -920,6 +921,7 @@ PRODUCT_PACKAGES += \
     libDBAccessor_ISP \
     libDR \
     libDefaultFpsActor \
+    libFaceUnlock \
     libFrameRecord \
     libHISCppAlgos \
     libIntelligentFocus \
@@ -1114,6 +1116,7 @@ PRODUCT_PACKAGES += \
     libcamera.custom.af_assist_pdp \
     libcamera.customae \
     libcamera.customflk \
+    libcamera2ndk_vendor-stock \
     libcamera_scene \
     libcameracustom.camera.3a \
     libcameracustom.camera.isp \
@@ -1202,6 +1205,7 @@ PRODUCT_PACKAGES += \
     libforkexecwrap \
     libformatter_mtk \
     libfsmsmartpaparse \
+    libgazetracking.arcsoft \
     libged \
     libgf_hal \
     libgpud \
@@ -1250,7 +1254,6 @@ PRODUCT_PACKAGES += \
     libjpegdecoder_malachite \
     libjpegencoder_malachite \
     libksensor \
-    libladder \
     liblpnr \
     libmbrainSDKv \
     libmfllcore \
@@ -1273,6 +1276,7 @@ PRODUCT_PACKAGES += \
     libmicamera_aidl_utils \
     libmicamera_hal_core \
     libmicamjson \
+    libmiface \
     libmigpese@2.0 \
     libminikin.xiaomi \
     libmipc \
@@ -1290,6 +1294,7 @@ PRODUCT_PACKAGES += \
     libmmagent \
     libmml \
     libmmlpqImpl \
+    libmnl_mtk \
     libmpbase \
     libmsbc_mtk \
     libmtk-fusion-ril-prop-vsim \
@@ -1577,7 +1582,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apuware.apusys-V3-ndk \
     vendor.mediatek.hardware.apuware.utils-V1-ndk_vendor \
     vendor.mediatek.hardware.audio@8.1 \
-    vendor.mediatek.hardware.bluetooth.audio-V1-ndk \
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk_stock \
     vendor.mediatek.hardware.camera.aovservice-V2-ndk \
     vendor.mediatek.hardware.camera.aovservice-V3-ndk \
     vendor.mediatek.hardware.camera.atms-V1-ndk \
@@ -1613,7 +1618,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk \
     vendor.mediatek.hardware.mtkradioex.voice-V1-ndk \
     vendor.mediatek.hardware.netdagent-V1-ndk \
-    vendor.mediatek.hardware.netdagent@1.0 \
+    vendor.mediatek.hardware.netdagent@1.0_stock \
     vendor.mediatek.hardware.neuropilot.agent-V1-ndk \
     vendor.mediatek.hardware.neuropilot.agent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.1 \
@@ -1630,6 +1635,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk \
     vendor.xiaomi.hardware.aidlbgservice-V1-impl \
     vendor.xiaomi.hardware.aidlbgservice-V1-ndk \
+    vendor.xiaomi.hardware.aon-V1-ndk \
     vendor.xiaomi.hardware.bgservice@1.0-impl \
     vendor.xiaomi.hardware.bgservice@1.0 \
     vendor.xiaomi.hardware.fx.tunnel-V1-ndk \
@@ -1755,6 +1761,7 @@ PRODUCT_PACKAGES += \
     manifest_isphal.xml \
     manifest_mmlpq.xml \
     mapper.mediatek.xml \
+    miface.xml \
     vendor.dolby.hardware.dms.xml \
     vendor.xiaomi.hardware.aidlbgservice-service.xml \
     vendor.xiaomi.hardware.bgservice@1.0-service.xml \
@@ -1774,6 +1781,7 @@ PRODUCT_PACKAGES += \
     android.hardware.nfc-service-tms \
     android.hardware.security.keymint@3.0-service.mitee \
     camerahalserver \
+    mifaced \
     mtkfusionrild \
     tetheroffloadservice \
     vendor.dolby.hardware.dms@2.0-service \
