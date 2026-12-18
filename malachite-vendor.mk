@@ -469,6 +469,128 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/malachite/proprietary/odm/etc/camera/xiaomi/watermark/ic_wp_zhang_jia_jie.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/ic_wp_zhang_jia_jie.webp \
     vendor/xiaomi/malachite/proprietary/odm/etc/camera/xiaomi/watermark/noise_logo.png:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/noise_logo.png \
     vendor/xiaomi/malachite/proprietary/odm/etc/camera/xiaomiSceneDetection.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomiSceneDetection.xml \
+    vendor/xiaomi/malachite/proprietary/odm/etc/df_default.xml:$(TARGET_COPY_OUT_ODM)/etc/df_default.xml \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLutInfo.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_0.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_1.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_10.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_11.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_12.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_13.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_13.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_14.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_14.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_15.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_15.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_16.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_16.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_17.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_17.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_18.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_18.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_19.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_19.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_2.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_20.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_20.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_21.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_21.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_22.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_22.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_23.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_23.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_24.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_24.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_25.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_26.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_26.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_27.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_27.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_3.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_4.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_5.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_6.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_7.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_8.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_36_02_0b_dsc_vdo/miLut_9.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLutInfo.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_0.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_1.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_10.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_11.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_12.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_13.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_13.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_14.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_14.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_15.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_15.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_16.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_16.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_17.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_17.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_18.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_18.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_19.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_19.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_2.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_20.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_20.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_21.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_21.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_22.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_22.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_23.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_23.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_24.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_24.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_25.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_26.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_26.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_27.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_27.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_3.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_4.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_5.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_6.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_7.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_8.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0a_dsc_vdo/miLut_9.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLutInfo.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_0.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_1.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_10.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_11.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_12.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_13.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_13.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_14.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_14.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_15.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_15.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_16.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_16.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_17.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_17.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_18.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_18.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_19.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_19.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_2.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_20.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_20.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_21.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_21.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_22.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_22.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_23.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_23.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_24.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_24.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_25.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_26.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_26.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_27.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_27.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_3.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_4.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_5.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_6.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_7.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_8.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_42_02_0d_dsc_vdo/miLut_9.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLutInfo.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_0.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_1.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_10.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_11.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_12.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_13.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_13.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_14.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_14.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_15.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_15.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_16.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_16.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_17.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_17.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_18.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_18.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_19.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_19.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_2.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_20.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_20.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_21.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_21.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_22.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_22.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_23.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_23.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_24.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_24.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_25.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_26.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_26.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_27.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_27.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_3.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_4.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_5.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_6.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_7.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_8.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_o16u_44_0f_0c_dsc_vdo/miLut_9.txt \
+    vendor/xiaomi/malachite/proprietary/odm/etc/dsi_o16u_36_02_0b_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_o16u_36_02_0b_dsc_vdo_mi.xml \
+    vendor/xiaomi/malachite/proprietary/odm/etc/dsi_o16u_42_02_0a_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_o16u_42_02_0a_dsc_vdo_mi.xml \
+    vendor/xiaomi/malachite/proprietary/odm/etc/dsi_o16u_42_02_0d_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_o16u_42_02_0d_dsc_vdo_mi.xml \
+    vendor/xiaomi/malachite/proprietary/odm/etc/dsi_o16u_44_0f_0c_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_o16u_44_0f_0c_dsc_vdo_mi.xml \
+    vendor/xiaomi/malachite/proprietary/odm/etc/init/display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/display.rc \
     vendor/xiaomi/malachite/proprietary/odm/etc/libnfc-tms_RF_EC2.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-tms_RF_EC2.conf \
     vendor/xiaomi/malachite/proprietary/odm/etc/libnfc-tms_RF_GB1.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-tms_RF_GB1.conf \
     vendor/xiaomi/malachite/proprietary/odm/etc/libnfc-tms_thn31f.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-tms_thn31f.conf \
@@ -748,6 +870,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram-sevice.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
+    vendor/xiaomi/malachite/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/volte_clientapi_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/volte_clientapi_ua.rc \
     vendor/xiaomi/malachite/proprietary/vendor/etc/init/wlan_assistant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wlan_assistant.rc \
@@ -924,6 +1047,7 @@ PRODUCT_PACKAGES += \
     libHISCppAlgos \
     libIntelligentFocus \
     libJpgEncPipe \
+    libMiDispDevManager \
     libMiMotion \
     libMiPhotoFilter \
     libMiVideoFilter \
@@ -951,6 +1075,7 @@ PRODUCT_PACKAGES += \
     libaal_key \
     libaal_sec \
     libaalservice \
+    libadaptivehdr \
     libaiawb_fs \
     libaiawb_fs_model \
     libaiawb_moon \
@@ -1152,6 +1277,7 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_mi_plugin \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
+    libcolortempmode \
     libcom.xiaomi.attribute \
     libcom.xiaomi.debug \
     libcom.xiaomi.ecoenginemonitor \
@@ -1170,6 +1296,11 @@ PRODUCT_PACKAGES += \
     libcvsd_mtk \
     libdapparamstorage \
     libdeccfg \
+    libdisplaycount \
+    libdisplayfeature \
+    libdisplayfeatureservice \
+    libdisplaylog \
+    libdither \
     libdlbdsservice \
     libdlbpreg \
     libdlrmsc \
@@ -1178,6 +1309,7 @@ PRODUCT_PACKAGES += \
     libdolbyottcameracontrol \
     libdpframework \
     libeffecthal.base \
+    libeyecare \
     libfacerelight \
     libfeature.aiseg \
     libfeature.face \
@@ -1199,6 +1331,7 @@ PRODUCT_PACKAGES += \
     libfeaturepolicy_dbhandler \
     libfgauge_gm30 \
     libfile_op \
+    libflatmode \
     libforkexecwrap \
     libformatter \
     libfsmsmartpaparse \
@@ -1210,12 +1343,14 @@ PRODUCT_PACKAGES += \
     libgralloctypes_mtk \
     libgwsdv2-ril \
     libgwsdv3-ril \
+    libhdrmode \
     libhdrvideo \
     libheichal \
     libhfmanager \
     libhfmanagerwrapper \
     libhis_face_tracking \
     libhis_motion_tracker \
+    libhistprocess \
     libhwm \
     libifcutils_mtk \
     libimagebuffer_wrapper \
@@ -1255,7 +1390,11 @@ PRODUCT_PACKAGES += \
     libmbrainSDKv \
     libmfllcore \
     libmgr3a.adapt \
+    libmiBrightness \
     libmiSATTranslate \
+    libmiSensorCtrl \
+    libmiXmlParser \
+    libmi_dspp \
     libmiai_deblur \
     libmiaio_aio_seg \
     libmialgo_ai_vision \
@@ -1468,6 +1607,7 @@ PRODUCT_PACKAGES += \
     libnxp_extamp_intf \
     liboemcrypto \
     libofflinedebugdata \
+    libpaperMode \
     libpda_usdriver \
     libportrait_repair_apu \
     libpq_cust_base \
@@ -1486,23 +1626,28 @@ PRODUCT_PACKAGES += \
     libremosaiclib \
     librfs_warp \
     librgbwlightsensor \
+    librhytheyecare \
     librilfusion \
     librt_extamp_intf \
     libscltm \
+    libsdr2hdr \
     libshadowhook \
     libsi_sixth \
     libsilkybrightnesscore \
     libspeech_enh_lib \
     libspeechparser_vendor \
+    libsre \
     libstorage_otp \
     libsysenv \
     libteecli \
     libtflite_mtk \
     libtrm \
+    libtruetone \
     libultrahdr_malachite \
     libvia-ril \
     libviamipc-ril \
     libvideoBokeh \
+    libvideomode \
     libvividhdr \
     libvow_ap_test_aa \
     libvow_ap_test_dd \
@@ -1622,7 +1767,20 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.nvram-V1-ndk \
     vendor.mediatek.hardware.power@1.1 \
     vendor.mediatek.hardware.power@2.0 \
+    vendor.mediatek.hardware.pq@2.0 \
+    vendor.mediatek.hardware.pq@2.1 \
+    vendor.mediatek.hardware.pq@2.10 \
+    vendor.mediatek.hardware.pq@2.11 \
+    vendor.mediatek.hardware.pq@2.2 \
+    vendor.mediatek.hardware.pq@2.3 \
+    vendor.mediatek.hardware.pq@2.4 \
+    vendor.mediatek.hardware.pq@2.5 \
+    vendor.mediatek.hardware.pq@2.6 \
+    vendor.mediatek.hardware.pq@2.7 \
+    vendor.mediatek.hardware.pq@2.8 \
+    vendor.mediatek.hardware.pq@2.9 \
     vendor.mediatek.hardware.pq_aidl-V2-ndk \
+    vendor.mediatek.hardware.pq_aidl-V3-ndk \
     vendor.mediatek.hardware.pq_aidl-V4-ndk \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
     vendor.mediatek.hardware.videotelephony-V1-ndk \
@@ -1633,6 +1791,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.aidlbgservice-V1-ndk \
     vendor.xiaomi.hardware.bgservice@1.0-impl \
     vendor.xiaomi.hardware.bgservice@1.0 \
+    vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk \
     vendor.xiaomi.hardware.fx.tunnel-V1-ndk \
     vendor.xiaomi.hardware.quickcamera-V1-ndk \
     vendor.xiaomi.sensor.citsensorservice-V1-ndk \
@@ -1732,6 +1891,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.plugin.swjpegencode \
     com.xiaomi.plugin.videofilter \
     com.xiaomi.plugin.watermark \
+    displayfeature.default \
     libHISCppAlgos_odm \
     libdeflicker \
     libhis_motion_tracker_odm \
@@ -1759,11 +1919,13 @@ PRODUCT_PACKAGES += \
     vendor.dolby.hardware.dms.xml \
     vendor.xiaomi.hardware.aidlbgservice-service.xml \
     vendor.xiaomi.hardware.bgservice@1.0-service.xml \
+    vendor.xiaomi.hardware.displayfeature_aidl-service.xml \
     vendor.xiaomi.sensor.citsensorservice.aidl.xml \
     batterysecret \
     ccci_mdinit \
     ccci_rpcd \
     conninfra_loader \
+    displayfeature \
     fuelgauged \
     fuelgauged_nvram \
     android.hardware.gatekeeper-service.mitee \
@@ -1782,6 +1944,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mmlpq@V1-service \
     vendor.mediatek.hardware.nvram-service \
     vendor.mediatek.hardware.pq_aidl-service \
+    vendor.xiaomi.hardware.displayfeature_aidl-service \
     vendor.xiaomi.hardware.secure_element-service \
     vtservice_aidl \
     ipsec_mon \
