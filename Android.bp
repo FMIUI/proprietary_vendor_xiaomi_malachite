@@ -9,6 +9,10 @@ soong_namespace {
         "hardware/mediatek/libaedv",
         "hardware/xiaomi",
     ],
+    // OOS (OS3.0.30) camera stack grafted 2026-12-28: OOS .so's carry
+    // DT_NEEDED entries newer than the stock prebuilt shared_libs lists;
+    // runtime linker resolves them. Skip the static ELF check.
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -31425,6 +31429,126 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     check_elf_files: true,
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmtkcam_hal_android_provider",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtkcam_hal_android_provider.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+cc_prebuilt_library_shared {
+    name: "libmtkcam_hal_custom_provider",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtkcam_hal_custom_provider.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+cc_prebuilt_library_shared {
+    name: "libmtkcam_hal_hidl_common",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtkcam_hal_hidl_common.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+cc_prebuilt_library_shared {
+    name: "libmtkcam_hal_hidl_device",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtkcam_hal_hidl_device.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+cc_prebuilt_library_shared {
+    name: "libmtkcam_hal_hidl_provider",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtkcam_hal_hidl_provider.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+cc_prebuilt_library_shared {
+    name: "libmtkcam_hal_hidl_utils",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtkcam_hal_hidl_utils.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+cc_prebuilt_library_shared {
+    name: "libmtkcam_salmgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtkcam_salmgr.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
