@@ -1901,7 +1901,7 @@ PRODUCT_PACKAGES += \
     EuiccGoogle \
     HotwordEnrollmentOKGoogleRISCV \
     HotwordEnrollmentXGoogleRISCV \
-    MiuiCamera \
+    MiuiCameraLeica \
     com.android.hotwordenrollment.common.util \
     CommandService.xml \
     android.hardware.gatekeeper-service.mitee.xml \

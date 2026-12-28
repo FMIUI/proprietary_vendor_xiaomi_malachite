@@ -29910,9 +29910,10 @@ android_app_import {
 }
 
 android_app_import {
-    name: "MiuiCamera",
+    name: "MiuiCameraLeica",
     owner: "xiaomi",
     apk: "proprietary/product/priv-app/MiuiCamera/MiuiCamera.apk",
+    filename: "MiuiCamera.apk",
     certificate: "platform",
     dex_preopt: {
         enabled: false,
