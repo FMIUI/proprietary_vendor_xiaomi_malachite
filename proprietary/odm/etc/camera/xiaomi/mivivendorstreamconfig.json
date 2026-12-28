@@ -895,7 +895,8 @@
                 "MialgoOpMode": 32772,
                 "RoleIds": [
                     0,
-                    21
+                    21,
+                    62
                 ],
                 "Signature": "RearSimpleVideo",
                 "BufferLimitCnt": 12,
@@ -909,7 +910,7 @@
                     {
                         "roleId": 0,
                         "ratio": 0.0,
-                        "isPhysicalStream": false,
+                        "isPhysicalStream": true,
                         "format": 4096,
                         "usage": 0,
                         "dataSpace": 0
@@ -918,7 +919,7 @@
                     {
                         "roleId": 0,
                         "ratio": 0.0,
-                        "isPhysicalStream": false,
+                        "isPhysicalStream": true,
                         "format": 8222,
                         "usage": 0,
                         "dataSpace": 0
@@ -927,7 +928,34 @@
                     {
                         "roleId": 0,
                         "ratio": 0.0,
-                        "isPhysicalStream": false,
+                        "isPhysicalStream": true,
+                        "format": 538982489,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    // ultrawide_NV12buffer - role21 / sensor2
+                    {
+                        "roleId": 21,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 4096,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    // ultrawide_F1buffer - role21 / sensor2
+                    {
+                        "roleId": 21,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 8222,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    // ultrawide_MEbuffer - role21 / sensor2
+                    {
+                        "roleId": 21,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
                         "format": 538982489,
                         "usage": 0,
                         "dataSpace": 0

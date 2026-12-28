@@ -172,6 +172,116 @@ PREVIEWER_MIHAL_MOVIE_UFBC_PREV = 5,
                     }
                 ]
             },
+{
+                // RoleIdRearSatVideo
+                "RoleId" : 62,
+                // Burst capture num limit
+                "BurstCaptureNumLimit" : 50,
+                "PhgStreamFormat": [
+                    {
+                        "phgType" : 0,
+                        "format" : [8707]
+                    },
+                    {
+                        "phgType" : 1,
+                        "format" : [8705, 8217]
+                    },
+                    {
+                        "phgType" : 2,
+                        "format" : [8707]
+                    },
+                    {
+                        "phgType" : 3,
+                        "format" : [32]
+                    },
+                    {
+                        "phgType" : 4,
+                        "format" : [8707]
+                    },
+                    {
+                        "phgType" : 5,
+                        "format" : [8707]
+                    },
+                    {
+                        "phgType" : 8,
+                        "format" : [8707]
+                    },
+                    {
+                        "phgType" : 9,
+                        "format" : [8707, 8217]
+                    },
+                    {
+                        "phgType" : 22,
+                        "format" : [8705]
+                    },
+                    {
+                        "phgType" : 24,
+                        "format" : [8707, 8217]
+                    },
+                    {
+                        "phgType" : 25,
+                        "format" : [8705, 8217]
+                    },
+                    {
+                        "phgType" : 26,
+                        "format" : [8705, 8217]
+                    },
+                    {
+                        "phgType" : 27,
+                        "format" : [8705, 8217]
+                    },
+                    {
+                        "phgType" : 31,
+                        "format" : [32]
+                    },
+                    {
+                        "phgType" : 32,
+                        "format" : [32, 32, 32]
+                    },
+                    {
+                        "phgType" : 33,
+                        "format" : [32]
+                    },
+                    {
+                        "phgType" : 37,
+                        "format" : [32]
+                    },
+                    {
+                        "phgType" : 38,
+                        "format" : [32]
+                    },
+                    {
+                        "phgType" : 39,
+                        "format" : [8705]
+                    }
+                ],
+                "PrevStreamFormat": [
+                    {
+                        "prevType": 0,
+                        "format": [4096, 8222, 538982489]
+                    },
+                    {
+                        "prevType": 1,
+                        "format": [32]
+                    },
+                    {
+                        "prevType": 2,
+                        "format": [54, 8222, 538982489]
+                    },
+                    {
+                        "prevType": 3,
+                        "format": [4096, 8222, 538982489]
+                    },
+                    {
+                        "prevType": 4,
+                        "format": [4096, 8222, 538982489]
+                    },
+                    {
+                        "prevType": 5,
+                        "format": [9476, 8222, 538982489]
+                    }
+                ]
+            },
             {
                 // RoleIdFront
                 "RoleId" : 1,
