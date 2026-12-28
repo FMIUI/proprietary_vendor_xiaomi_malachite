@@ -13,26 +13,6 @@
                 ]
             },
             {
-                "NodeName": "com.xiaomi.plugin.asdasync",
-                "NodeInstance": "AsdAsyncInstance0",
-                "NodeProperty": [
-                    {
-                        "NodePropertyName": "NodeMask",
-                        "NodePropertyValue": 1
-                    }
-                ]
-            },
-            {
-                "NodeName": "",
-                "NodeInstance": "virtualSinkbuffer",
-                "NodeProperty": [
-                    {
-                        "NodePropertyName": "NodeMask",
-                        "NodePropertyValue": 1536
-                    }
-                ]
-            },
-            {
                 "NodeName": "com.xiaomi.plugin.virtual",
                 "NodeInstance": "virtualInstance0",
                 "NodeProperty": [
@@ -169,18 +149,7 @@
                 },
                 "DstPort": {
                     "PortId": 0,
-                    "NodeInstance": "virtualSinkbuffer"
-                }
-            },
-            {
-                "SrcPort": {
-                    "PortId": 0,
-                    "NodeInstance": "virtualSinkbuffer"
-                },
-                "DstPort": {
-                    "PortId": 0,
-                    "NodeInstance": "AsdAsyncInstance0",
-                    "PortFormat": "YUV420_NV12"
+                    "NodeInstance": "SinkBuffer"
                 }
             },
             {
