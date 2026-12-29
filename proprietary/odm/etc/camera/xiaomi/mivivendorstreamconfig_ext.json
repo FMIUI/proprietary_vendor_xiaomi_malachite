@@ -1,18 +1,13 @@
 {
-    // refer to this doc for more details: https://xiaomi.f.mioffice.cn/sheets/shtk43Bhy0laP0Ouu25rkBb0FOe?sheet=32cca1
     "ModeList": {
         "Mode": [
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9005, StreamConfigModeAlgoNormal
                 "VendorOpMode": 36869,
-                // 0x8001, MiaStreamConfigModeSAT
                 "MialgoOpMode": 32769,
                 "RoleIds": [
                     0
                 ],
-                // RearSat
                 "Signature": "RearSat",
                 "BufferLimitCnt": 12,
                 "minZSLQLength": 9,
@@ -21,10 +16,8 @@
                     4000,
                     4000
                 ],
-                // 0001 1001 0101, 0x195 mihalMfnr/burst/hdr/rawhdr/sn
-                "FeatureMask" : 437,
+                "FeatureMask": 437,
                 "StreamConfig": [
-                    // bayer14_拍照	0	0	8705	131123	146931712
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -33,7 +26,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // raw16_拍照	0	0	32	131123	146931712
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -42,7 +34,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -52,7 +43,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // NV12buffer	0	0	4096	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -61,7 +51,6 @@
                         "stream_prop": 17,
                         "dataSpace": 0
                     },
-                    // F1buffer	0	0	8222	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -70,7 +59,6 @@
                         "stream_prop": 17,
                         "dataSpace": 0
                     },
-                    // MEbuffer	0	0	538982489	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -82,17 +70,13 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9005, StreamConfigModeAlgoNormal
                 "VendorOpMode": 36869,
-                // 0x8001, MiaStreamConfigModeSAT
                 "MialgoOpMode": 32769,
                 "RoleIds": [
                     21,
                     22
                 ],
-                // RearSat
                 "Signature": "RearSat",
                 "BufferLimitCnt": 12,
                 "minZSLQLength": 9,
@@ -101,10 +85,8 @@
                     4000,
                     4000
                 ],
-                // 0001 1001 0101, 0x195 mihalMfnr/burst/hdr/rawhdr/sn
-                "FeatureMask" : 437,
+                "FeatureMask": 437,
                 "StreamConfig": [
-                    // bayer10_拍照	0	0	8705	131123	146931712
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -113,7 +95,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // raw16_拍照	0	0	32	131123	146931712
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -122,7 +103,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -132,7 +112,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // NV12buffer	0	0	4096	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -141,7 +120,6 @@
                         "stream_prop": 17,
                         "dataSpace": 0
                     },
-                    // F1buffer	0	0	8222	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -150,7 +128,6 @@
                         "stream_prop": 17,
                         "dataSpace": 0
                     },
-                    // MEbuffer	0	0	538982489	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -162,11 +139,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9008, StreamConfigModeAlgoManual
                 "VendorOpMode": 36872,
-                // 0x8003, MiaStreamConfigModeMiuiManual
                 "MialgoOpMode": 32771,
                 "RoleIds": [
                     0
@@ -179,10 +153,8 @@
                     700,
                     4000
                 ],
-                // 001, 0x1, mihalMfnr
-                "FeatureMask" : 1,
+                "FeatureMask": 1,
                 "StreamConfig": [
-                    // wide_bayer14_拍照	0	0	8705	131123	146931712
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -191,7 +163,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // wide_R1buffer	0	0	8217	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -201,7 +172,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // wide_NV12_预览
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -209,7 +179,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1_预览
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -217,7 +186,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_ME_预览
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -228,11 +196,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9008, StreamConfigModeAlgoManual
                 "VendorOpMode": 36872,
-                // 0x8003, MiaStreamConfigModeMiuiManual
                 "MialgoOpMode": 32771,
                 "RoleIds": [
                     21
@@ -245,10 +210,8 @@
                     700,
                     4000
                 ],
-                // 001, 0x1, mihalMfnr
-                "FeatureMask" : 1,
+                "FeatureMask": 1,
                 "StreamConfig": [
-                    // wide_bayer10_拍照	0	0	8705	131123	146931712
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -257,7 +220,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // wide_R1buffer	0	0	8217	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -267,7 +229,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // wide_NV12_预览
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -275,7 +236,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1_预览
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -283,7 +243,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_ME_预览
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -294,11 +253,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9000, StreamConfigModeAlgoDual
                 "VendorOpMode": 36864,
-                // 0x8002, StreamConfigModeBokeh
                 "MialgoOpMode": 32770,
                 "RoleIds": [
                     61,
@@ -307,16 +263,13 @@
                 "Signature": "DualBokeh",
                 "BufferLimitCnt": 8,
                 "minZSLQLength": 6,
-                // Bokeh 12/1, HDRBokeh 12/3, SNBokeh 12/6
                 "VendorSnapshotBufferQueueSize": 30,
                 "FlushWaitTimeMs": [
                     4000,
                     4000
                 ],
-                // 0001 0001 0001, 0x111, mihalMfnr/hdrBokeh/snBokeh
-                "FeatureMask" : 273,
+                "FeatureMask": 273,
                 "StreamConfig": [
-                    // nv12 stream of master
                     {
                         "bokehSig": 0,
                         "ratio": 0.0,
@@ -326,7 +279,6 @@
                         "stream_prop": 17,
                         "dataSpace": 146931712
                     },
-                    // f1 stream of master
                     {
                         "bokehSig": 0,
                         "ratio": 0.0,
@@ -336,7 +288,6 @@
                         "stream_prop": 17,
                         "dataSpace": 146931712
                     },
-                    // me stream of master
                     {
                         "bokehSig": 0,
                         "ratio": 0.0,
@@ -346,7 +297,6 @@
                         "stream_prop": 17,
                         "dataSpace": 146931712
                     },
-                    // nv12 stream of slave
                     {
                         "bokehSig": 2,
                         "ratio": 0.0,
@@ -356,7 +306,6 @@
                         "stream_prop": 17,
                         "dataSpace": 146931712
                     },
-                    // f1 stream of slave
                     {
                         "bokehSig": 2,
                         "ratio": 0.0,
@@ -366,7 +315,6 @@
                         "stream_prop": 17,
                         "dataSpace": 146931712
                     },
-                    // me stream of slave
                     {
                         "bokehSig": 2,
                         "ratio": 0.0,
@@ -376,9 +324,7 @@
                         "stream_prop": 17,
                         "dataSpace": 146931712
                     },
-                    // bayer10 stream of master
                     {
-                        // BokehCamSig::masterRaw
                         "bokehSig": 1,
                         "ratio": 0.0,
                         "isPhysicalStream": true,
@@ -387,9 +333,7 @@
                         "usage": 3,
                         "dataSpace": 146931712
                     },
-                    // bayer10 stream of slave
                     {
-                        // BokehCamSig::slaveRaw
                         "bokehSig": 3,
                         "ratio": 0.0,
                         "isPhysicalStream": true,
@@ -398,7 +342,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // R1buffer stream of master
                     {
                         "bokehSig": 0,
                         "ratio": 0.0,
@@ -409,9 +352,7 @@
                         "stream_prop": 13,
                         "dataSpace": 146931712
                     },
-                    // raw16 stream of master for sebokeh
                     {
-                        // BokehCamSig::masterRaw
                         "bokehSig": 1,
                         "ratio": 0.0,
                         "isPhysicalStream": true,
@@ -419,9 +360,7 @@
                         "usage": 3,
                         "dataSpace": 146931712
                     },
-                    // raw16 stream of slave for sebokeh
                     {
-                        // BokehCamSig::slaveRaw
                         "bokehSig": 3,
                         "ratio": 0.0,
                         "isPhysicalStream": true,
@@ -432,11 +371,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9005, StreamConfigModeAlgoNormal
                 "VendorOpMode": 36869,
-                // 0x8005, MiaStreamConfigModeMiuiZslFront
                 "MialgoOpMode": 32773,
                 "RoleIds": [
                     1
@@ -449,10 +385,8 @@
                     4000,
                     4000
                 ],
-                // 0001 0001 0001, 0x111, mihalMfnr/hdr/sn
-                "FeatureMask" : 273,
+                "FeatureMask": 273,
                 "StreamConfig": [
-                    // cam1_bayer10_拍照
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -461,7 +395,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_raw16_拍照
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -470,7 +403,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -480,7 +412,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // cam1_NV12buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -488,7 +419,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // cam1_F1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -496,7 +426,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // cam1_MEbuffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -507,11 +436,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9001, StreamConfigModeQCFALite
                 "VendorOpMode": 36865,
-                // 0x8005, MiaStreamConfigModeMiuiZslFront
                 "MialgoOpMode": 32773,
                 "RoleIds": [
                     1
@@ -524,10 +450,8 @@
                     4000,
                     4000
                 ],
-                // 0001 0001 0001, 0x111, mihalMfnr/hdr/sn
-                "FeatureMask" : 273,
+                "FeatureMask": 273,
                 "StreamConfig": [
-                    // cam1_bayer10_拍照
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -536,7 +460,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_raw16_拍照
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -545,7 +468,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -555,7 +477,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // cam1_NV12buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -563,7 +484,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // cam1_F1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -571,7 +491,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // cam1_MEbuffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -582,11 +501,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9003, StreamConfigModeAlgoSingleRTB
                 "VendorOpMode": 36867,
-                // 0x8002, StreamConfigModeBokeh
                 "MialgoOpMode": 32770,
                 "RoleIds": [
                     1
@@ -599,10 +515,8 @@
                     700,
                     4000
                 ],
-                // 0001 0001, 0x11, mihalMfnr/hdr
-                "FeatureMask" : 17,
+                "FeatureMask": 17,
                 "StreamConfig": [
-                    // cam1_yuv_preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -610,7 +524,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_f1_preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -618,7 +531,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_me_preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -626,7 +538,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_bayer10_拍照
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -635,7 +546,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_raw16_拍照
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -643,7 +553,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // cam1_R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -656,11 +565,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9004, StreamConfigModeAlgoQCFAMFNR
                 "VendorOpMode": 36868,
-                // 0x80F3, MiaStreamConfigModeUltraPixelPhotography
                 "MialgoOpMode": 33011,
                 "RoleIds": [
                     0
@@ -673,10 +579,8 @@
                     4000,
                     4000
                 ],
-                // 0001 0001, 0x11, mihalMfnr/hdr
-                "FeatureMask" : 17,
+                "FeatureMask": 17,
                 "StreamConfig": [
-                    // bayer10 stream for binning size
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -686,7 +590,6 @@
                         "dataSpace": 146931712,
                         "isRemosaic": false
                     },
-                    // R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -696,7 +599,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // NV12buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -704,7 +606,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // F1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -712,7 +613,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // MEbuffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -720,7 +620,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // bayer10 stream for remosiac 4cell size
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -730,7 +629,6 @@
                         "isRemosaic": true,
                         "stream_prop": 20
                     },
-                    // bayer10 stream for remosiac sw e2e size
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -742,11 +640,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x9007, StreamConfigModeAlgoManualSuperHD
                 "VendorOpMode": 36871,
-                // 0x80F3, MiaStreamConfigModeUltraPixelPhotography
                 "MialgoOpMode": 33011,
                 "RoleIds": [
                     0
@@ -759,10 +654,8 @@
                     700,
                     4000
                 ],
-                // 0001, 0x1, mihalMfnr
-                "FeatureMask" : 1,
+                "FeatureMask": 1,
                 "StreamConfig": [
-                    // bayer14 stream for binning size
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -772,7 +665,6 @@
                         "dataSpace": 146931712,
                         "isRemosaic": false
                     },
-                    // R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -782,7 +674,6 @@
                         "stream_prop": 13,
                         "dataSpace": 0
                     },
-                    // NV12buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -790,7 +681,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // F1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -798,7 +688,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // MEbuffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -806,7 +695,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // bayer10 stream for remosiac 4cell size
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -816,7 +704,6 @@
                         "isRemosaic": true,
                         "stream_prop": 20
                     },
-                    // bayer10 stream for remosiac sw e2e size
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -828,11 +715,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x800A, StreamConfigModeMiuiSuperNight
                 "VendorOpMode": 32778,
-                // 0x800A, MiaStreamConfigModeMiuiSuperNight
                 "MialgoOpMode": 32778,
                 "RoleIds": [
                     0,
@@ -845,10 +729,8 @@
                     4000,
                     4000
                 ],
-                // 0001 0001 0000, 0x110, hdr/sn
-                "FeatureMask" : 272,
+                "FeatureMask": 272,
                 "StreamConfig": [
-                    // yuv stream for preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -856,7 +738,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // f1 stream for preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -864,7 +745,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // me stream for preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -872,7 +752,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // raw16 stream for sn
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -883,11 +762,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x800A, StreamConfigModeMiuiSuperNight
                 "VendorOpMode": 32778,
-                // 0x800A, MiaStreamConfigModeMiuiSuperNight
                 "MialgoOpMode": 32778,
                 "RoleIds": [
                     1
@@ -900,10 +776,8 @@
                     700,
                     4000
                 ],
-                // 0001 0000 0001, 0x101, mihalMfnr/yuvSn
-                "FeatureMask" : 257,
+                "FeatureMask": 257,
                 "StreamConfig": [
-                    // yuv stream for preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -911,7 +785,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // f1 stream for preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -919,7 +792,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // me stream for preview
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -927,7 +799,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // raw16 stream for sn
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -935,7 +806,6 @@
                         "usage": 3,
                         "dataSpace": 146931712
                     },
-                    // bayer10 stream for mihalMfnr
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -944,7 +814,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // R1buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -957,11 +826,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8004, StreamConfigModeMiuiVideo
                 "VendorOpMode": 32772,
-                // 0x8004, MiaStreamConfigModeMiuiVideo
                 "MialgoOpMode": 32772,
                 "RoleIds": [
                     0,
@@ -975,7 +841,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -984,7 +849,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -993,7 +857,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1005,16 +868,77 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8004, StreamConfigModeMiuiVideo
                 "VendorOpMode": 32772,
-                // 0x8004, MiaStreamConfigModeMiuiVideo
+                "MialgoOpMode": 32772,
+                "RoleIds": [
+                    63
+                ],
+                "Signature": "RearSimpleVideo",
+                "BufferLimitCnt": 12,
+                "VendorSnapshotBufferQueueSize": 30,
+                "FlushWaitTimeMs": [
+                    4000,
+                    4000
+                ],
+                "StreamConfig": [
+                    {
+                        "roleId": 0,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 4096,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    {
+                        "roleId": 0,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 8222,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    {
+                        "roleId": 0,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 538982489,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    {
+                        "roleId": 21,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 4096,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    {
+                        "roleId": 21,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 8222,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    {
+                        "roleId": 21,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 538982489,
+                        "usage": 0,
+                        "dataSpace": 0
+                    }
+                ]
+            },
+            {
+                "CameraUser": 0,
+                "VendorOpMode": 32772,
                 "MialgoOpMode": 32772,
                 "RoleIds": [
                     0
                 ],
-                // 4k nosat ufbc
                 "VideoSenceType": 7,
                 "Signature": "RearSimpleVideo",
                 "BufferLimitCnt": 12,
@@ -1024,7 +948,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1033,7 +956,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1042,7 +964,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1054,16 +975,13 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8004, StreamConfigModeMiuiVideo
                 "VendorOpMode": 32772,
-                // 0x8004, MiaStreamConfigModeMiuiVideo
                 "MialgoOpMode": 32772,
                 "RoleIds": [
-                    0
+                    0,
+                    21
                 ],
-                // 4k nosat ufbc
                 "VideoSenceType": 12,
                 "Signature": "RearSimpleVideo",
                 "BufferLimitCnt": 12,
@@ -1073,7 +991,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer  0   0   1   4096    0   0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1082,7 +999,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer    0   0   1   8222    0   0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1091,7 +1007,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer    0   0   1   538982489   0   0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1103,16 +1018,12 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8004, StreamConfigModeMiuiVideo
                 "VendorOpMode": 32772,
-                // 0x8004, MiaStreamConfigModeMiuiVideo
                 "MialgoOpMode": 32772,
                 "RoleIds": [
                     0
                 ],
-                // 4k MODE_FAST_MOTION no ufbc
                 "VideoSenceType": 13,
                 "Signature": "RearSimpleVideo",
                 "BufferLimitCnt": 12,
@@ -1122,7 +1033,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer  0   0   1   4096    0   0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1131,7 +1041,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer    0   0   1   8222    0   0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1140,7 +1049,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer    0   0   1   538982489   0   0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1152,11 +1060,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8004, StreamConfigModeMiuiVideo
                 "VendorOpMode": 32772,
-                // 0x8004, MiaStreamConfigModeMiuiVideo
                 "MialgoOpMode": 32772,
                 "RoleIds": [
                     1
@@ -1169,7 +1074,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1178,7 +1082,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1187,7 +1090,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1199,11 +1101,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x800f, StreamConfigModeMiuiSUPEREISPROVideo
                 "VendorOpMode": 32783,
-                // 0x800f, MiaStreamConfigModeMiuiSUPEREISPROVideo
                 "MialgoOpMode": 32783,
                 "RoleIds": [
                     0,
@@ -1218,7 +1117,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1227,7 +1125,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1236,7 +1133,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1248,11 +1144,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x800d, StreamConfigModeMiuiSUPEREISVideo
                 "VendorOpMode": 32781,
-                // 0x800d, MiaStreamConfigModeMiuiSUPEREISVideo
                 "MialgoOpMode": 32781,
                 "RoleIds": [
                     0,
@@ -1267,7 +1160,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1276,7 +1168,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1285,7 +1176,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1297,11 +1187,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x0000, StreamConfigModeNormal
                 "VendorOpMode": 0,
-                // 0x0000, MiaStreamConfigModeNormal
                 "MialgoOpMode": 0,
                 "RoleIds": [
                     0
@@ -1314,7 +1201,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1323,7 +1209,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1332,7 +1217,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1344,11 +1228,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x0000, StreamConfigModeNormal
                 "VendorOpMode": 0,
-                // 0x0000, MiaStreamConfigModeNormal
                 "MialgoOpMode": 0,
                 "RoleIds": [
                     0
@@ -1361,10 +1242,8 @@
                     4000,
                     4000
                 ],
-                // 010, 0x2, vendorMfnr
-                "FeatureMask" : 2,
+                "FeatureMask": 2,
                 "StreamConfig": [
-                    // wide_bayer10_拍照
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1374,7 +1253,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1383,7 +1261,6 @@
                         "usage": 131123,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1392,7 +1269,6 @@
                         "usage": 131123,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1404,11 +1280,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8008, StreamConfigModeMiuiPanorama
                 "VendorOpMode": 32776,
-                // 0x8008, MiaStreamConfigModeMiuiPanorama
                 "MialgoOpMode": 32776,
                 "RoleIds": [
                     0,
@@ -1422,7 +1295,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1431,7 +1303,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1440,7 +1311,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1452,11 +1322,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8019, StreamConfigModeMiuiVideoBeautyWithEIS
                 "VendorOpMode": 32793,
-                // 0x8019, MiaStreamConfigModeMiuiVideoBeautyWithEIS
                 "MialgoOpMode": 32793,
                 "RoleIds": [
                     0,
@@ -1471,7 +1338,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer 0       0       1       4096    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1479,7 +1345,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer 0       0       1       8222    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1487,7 +1352,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer 0       0       1       538982489    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1498,11 +1362,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x800C, StreamConfigModeMiuiVlog
                 "VendorOpMode": 32780,
-                // 0x800C, MiaStreamConfigModeMiuiVlog
                 "MialgoOpMode": 32780,
                 "RoleIds": [
                     0,
@@ -1517,7 +1378,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer 0       0       1       4096    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1525,7 +1385,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer 0       0       1       8222    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1533,7 +1392,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer 0       0       1       538982489    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1544,49 +1402,39 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8031, StreamConfigModeMiuiVideoNight
                 "VendorOpMode": 32817,
-                // 0x800A, MiaStreamConfigModeMiuiSuperNight
                 "MialgoOpMode": 32778,
                 "RoleIds": [
                     0
                 ],
-                // VideoNight
                 "Signature": "VideoNight",
                 "BufferLimitCnt": 12,
                 "VendorSnapshotBufferQueueSize": 30,
                 "FlushWaitTimeMs": 4000,
                 "StreamConfig": [
-                    // wide_buffer	0	0	1	eImgFmt_RAW16	0	0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
                         "format": 32,
                         "usage": 131123,
                         "dataSpace": 146931712,
-                        "stream_prop": 19      // eImgFmt_BAYER14_UNPAK
+                        "stream_prop": 19
                     }
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8032, StreamConfigModeMiuiCineModeWithBokeh
                 "VendorOpMode": 32818,
-                // 0x8032, MiaStreamConfigModeMiuiCineModeWithBokeh
                 "MialgoOpMode": 32818,
                 "RoleIds": [
                     0
                 ],
-                // VideoNight
                 "Signature": "Cinematic",
                 "BufferLimitCnt": 12,
                 "VendorSnapshotBufferQueueSize": 30,
                 "FlushWaitTimeMs": 4000,
                 "StreamConfig": [
-                    // wide  NV12 buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1594,7 +1442,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // wide  F1 buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1602,7 +1449,6 @@
                         "usage": 131123,
                         "dataSpace": 146931712
                     },
-                    // wide  ME buffer
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1613,23 +1459,18 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8004, StreamConfigModeMiuiVideo
                 "VendorOpMode": 32772,
-                // 0x8004, MiaStreamConfigModeMiuiVideo
                 "MialgoOpMode": 32772,
                 "RoleIds": [
                     0
                 ],
                 "VideoSenceType": 5,
-                // 10bitLog
                 "Signature": "10bitLog",
                 "BufferLimitCnt": 12,
                 "VendorSnapshotBufferQueueSize": 30,
                 "FlushWaitTimeMs": 4000,
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1638,7 +1479,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1647,7 +1487,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1659,11 +1498,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0x8009, StreamConfigModeMiuiVideoBeauty
                 "VendorOpMode": 32777,
-                // 0x8009, MiaStreamConfigModeMiuiVideoBeauty
                 "MialgoOpMode": 32777,
                 "RoleIds": [
                     0,
@@ -1675,7 +1511,6 @@
                 "VendorSnapshotBufferQueueSize": 30,
                 "FlushWaitTimeMs": 4000,
                 "StreamConfig": [
-                    // wide_NV12buffer 0       0       1       4096    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1683,7 +1518,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer 0       0       1       8222    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1691,7 +1525,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer 0       0       1       538982489    0       0
                     {
                         "ratio": 0.0,
                         "isPhysicalStream": false,
@@ -1702,11 +1535,8 @@
                 ]
             },
             {
-                // CameraUser::SDK
                 "CameraUser": 0,
-                // 0x9011, StreamConfigModeThirdCameraBeauty
                 "VendorOpMode": 36881,
-                // 0x9011, MiaStreamConfigModeThirdCameraBeauty
                 "MialgoOpMode": 36881,
                 "RoleIds": [
                     1
@@ -1719,7 +1549,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 1,
                         "ratio": 0.0,
@@ -1728,7 +1557,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 1,
                         "ratio": 0.0,
@@ -1737,7 +1565,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 1,
                         "ratio": 0.0,
@@ -1747,60 +1574,51 @@
                         "dataSpace": 0
                     }
                 ]
-           },
-           {
-               // CameraUser::SDK
-               "CameraUser": 0,
-               // 0x9011, StreamConfigModeThirdCameraBeauty
-               "VendorOpMode": 36881,
-               // 0x9011, MiaStreamConfigModeThirdCameraBeauty
-               "MialgoOpMode": 36881,
-               "RoleIds": [
+            },
+            {
+                "CameraUser": 0,
+                "VendorOpMode": 36881,
+                "MialgoOpMode": 36881,
+                "RoleIds": [
                     64
                 ],
-               "Signature": "ThirdPartyBeauty",
-               "BufferLimitCnt": 12,
-               "VendorSnapshotBufferQueueSize": 30,
-               "FlushWaitTimeMs": [
+                "Signature": "ThirdPartyBeauty",
+                "BufferLimitCnt": 12,
+                "VendorSnapshotBufferQueueSize": 30,
+                "FlushWaitTimeMs": [
                     4000,
                     4000
                 ],
-               "StreamConfig": [
-                   // wide_NV12buffer	0	0	1	4096	0	0
-                   {
-                       "roleId": 0,
-                       "ratio": 0.0,
-                       "isPhysicalStream": true,
-                       "format": 4096,
-                       "usage": 0,
-                       "dataSpace": 0
-                   },
-                   // wide_F1buffer	0	0	1	8222	0	0
-                   {
-                       "roleId": 0,
-                       "ratio": 0.0,
-                       "isPhysicalStream": true,
-                       "format": 8222,
-                       "usage": 0,
-                       "dataSpace": 0
-                   },
-                   // wide_MEbuffer	0	0	1	538982489	0	0
-                   {
-                       "roleId": 0,
-                       "ratio": 0.0,
-                       "isPhysicalStream": true,
-                       "format": 538982489,
-                       "usage": 0,
-                       "dataSpace": 0
-                   }
-               ]
+                "StreamConfig": [
+                    {
+                        "roleId": 0,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 4096,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    {
+                        "roleId": 0,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 8222,
+                        "usage": 0,
+                        "dataSpace": 0
+                    },
+                    {
+                        "roleId": 0,
+                        "ratio": 0.0,
+                        "isPhysicalStream": true,
+                        "format": 538982489,
+                        "usage": 0,
+                        "dataSpace": 0
+                    }
+                ]
             },
             {
-                // CameraUser::SDK
                 "CameraUser": 0,
-                // 0x9200, StreamConfigModeThirdCameraVideoEIS
                 "VendorOpMode": 37376,
-                // 0x9200, MiaStreamConfigModeThirdCameraVideoEIS
                 "MialgoOpMode": 37376,
                 "RoleIds": [
                     0,
@@ -1814,7 +1632,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1823,7 +1640,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1832,7 +1648,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1844,11 +1659,8 @@
                 ]
             },
             {
-                // CameraUser::SDK
                 "CameraUser": 0,
-                // 0x9200, StreamConfigModeThirdCameraVideoEIS
                 "VendorOpMode": 37376,
-                // 0x9200, MiaStreamConfigModeThirdCameraVideoEIS
                 "MialgoOpMode": 37376,
                 "RoleIds": [
                     64
@@ -1861,7 +1673,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1870,7 +1681,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1879,7 +1689,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1891,11 +1700,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0xF010, StreamConfigModeQTIFOVC
                 "VendorOpMode": 61456,
-                // 0xF010, MiaStreamConfigModeQTIFOVC
                 "MialgoOpMode": 61456,
                 "RoleIds": [
                     0,
@@ -1910,7 +1716,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1919,7 +1724,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1928,7 +1732,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1940,11 +1743,8 @@
                 ]
             },
             {
-                // CameraUser::MIUI
                 "CameraUser": 0,
-                // 0xf010, StreamConfigModeQTIFOVC
                 "VendorOpMode": 61456,
-                // 0xf010, MiaStreamConfigModeQTIFOVC
                 "MialgoOpMode": 61456,
                 "RoleIds": [
                     0
@@ -1958,7 +1758,6 @@
                     4000
                 ],
                 "StreamConfig": [
-                    // wide_NV12buffer	0	0	1	4096	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1967,7 +1766,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_F1buffer	0	0	1	8222	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
@@ -1976,7 +1774,6 @@
                         "usage": 0,
                         "dataSpace": 0
                     },
-                    // wide_MEbuffer	0	0	1	538982489	0	0
                     {
                         "roleId": 0,
                         "ratio": 0.0,
